@@ -27,3 +27,7 @@ Và TP tính toán này cho các L tiếp theo sẽ lớn hơn L1 khoảng giá 
 16. _ladderTamGiaInp_: Nhập tâm giá thủ công. Khi trong ngày mình tìm được tâm giá chính xác thì nhập vào đây để xác định điểm vào lệnh cho L1. 
 17. _ladderMaxBuyPrice_: Giá cao nhất có thể BUY. Sẽ không vào buy L1 nếu giá cao hơn giá này
 18. _ladderMinSellPrice_: Giá thấp nhất có thể SELL. Sẽ không vào sell L1 nếu giá thấp hơn giá này
+
+Lưu ý là khi trade theo bậc thang thì khối lượng ban đầu sẽ là 0.01. Nếu muốn thay đổi khối lượng này thì dùng trường nhập Lot trên bảng đặt lệnh
+
+![lot](https://user-images.githubusercontent.com/131421734/233536933-3a38186a-8837-4311-b163-a5371b832aa3.png)
