@@ -6,6 +6,10 @@ Thiết lập các thông số chính trong tab **Inputs**
 
 ![settings](https://user-images.githubusercontent.com/131421734/233532613-3f7f5340-8780-4162-9fd9-f9c8c9b247ba.png)
 
+**---Stop Loss Options---**
+1. _SarSLModifier_: Số pip thêm vào khi tính toán STOPLOSS theo Parabolic SAR indicator. Nếu là vàng thì đặt giá trị là 10 cho 1 giá
+2. _slManualModifier_: Tỷ lệ thêm vào giá STOPLOSS để đặt lệnh. Giả sử khi đặt SL là mất 2 USD và _slManualModifier_ là 0.5 thì sẽ mất thêm 2*0.5 = 1 USD nữa. Đặt là 0 thì chỉ mất 2 USD nếu SL thôi
+
 **---Trade Bac Thang Options---**
 
 1. _ladderEnabled_: chọn true nếu muốn tự động ra vào lệnh theo phương pháp bậc thang của Su Huynh
