@@ -12,3 +12,5 @@ Sau khi copy file xong, mọi người click chuột phải vào ô Navigator v�
 ![chuot-phai](https://user-images.githubusercontent.com/131421734/233529471-4195b222-a7f8-4774-8f17-96e6b8fd927a.png)
 
 Sau đó click chuột vào BosVang và kéo thả nó vào trong biểu đồ để tiến hành thiết lập
+
+![add-vao-bieu-do](https://user-images.githubusercontent.com/131421734/233529856-0889ad83-15c7-47e2-a57a-a5bbb51f086d.png)
